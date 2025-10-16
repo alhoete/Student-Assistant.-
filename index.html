@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📚 منصة الطالب</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;600;700&display=swap');
+    body {
+      font-family: 'Tajawal', sans-serif;
+      margin: 0;
+      background-color: #0e1116;
+      color: #e6e6e6;
+      scroll-behavior: smooth;
+    }
+
+    /* ==== Header ==== */
+    header {
+      background: linear-gradient(135deg, #1f1f1f, #242933);
+      color: #f9f9f9;
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+      border-bottom: 2px solid #2a2f3d;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      color: #00bcd4;
+    }
+    header p {
+      color: #ccc;
+      font-size: 1.1rem;
+    }
+
+    /* ==== Navigation ==== */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background-color: #14181f;
+      padding: 12px 0;
+      border-bottom: 1px solid #222;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      text-decoration: none;
+      color: #e0e0e0;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #00bcd4;
+    }
+
+    /* ==== Sections ==== */
+    .section {
+      background-color: #1a1e25;
+      margin: 30px auto;
+      border-radius: 15px;
+      padding: 25px;
+      max-width: 900px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+    .section h2 {
+      color: #00bcd4;
+      border-bottom: 2px solid #2e3b4e;
+      padding-bottom: 5px;
+      margin-bottom: 20px;
+      font-size: 1.6rem;
+    }
+    .subject {
+      margin-bottom: 20px;
+      background: #101318;
+      border-radius: 10px;
+      padding: 15px;
+    }
+    .subject h3 {
+      color: #ffd54f;
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+    }
+    .subject a {
+      color: #4fc3f7;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .subject a:hover {
+      text-decoration: underline;
+      color: #81d4fa;
+    }
+
+    /* ==== Video ==== */
+    iframe {
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    /* ==== Footer ==== */
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #aaa;
+      background-color: #0c0f14;
+      border-top: 1px solid #222;
+      margin-top: 40px;
+      font-size: 0.95rem;
+    }
+
+    /* ==== Responsive ==== */
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+      nav { flex-wrap: wrap; gap: 10px; }
+      .section { padding: 15px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>📚 منصة الطالب</h1>
+    <p>مساحتك التعليمية التي تجمع كل الكتب والمراجع بسهولة.</p>
+  </header>
+
+  <nav>
+    <a href="#books">📘 الكتب</a>
+    <a href="#exams">📝 الامتحانات</a>
+    <a href="#videos">🎥 الفيديوهات</a>
+  </nav>
+
+  <section id="books" class="section">
+    <h2>📚 المواد الدراسية</h2>
+
+    <div class="subject">
+      <h3>الثقافة الإسلامية</h3>
+      <a href="https://drive.google.com/uc?export=download&id=1DVloVqDNuwsCnBW2iuqy3STN29B5uryn" target="_blank">تحميل الكتاب (PDF)</a>
+    </div>
+
+    <div class="subject">
+      <h3>الريادة والابتكار</h3>
+      <a href="https://drive.google.com/uc?export=download&id=1vR3zFreeafLOsVWwlU41T-eWjvOadsDJ" target="_blank">تحميل الكتاب (PDF)</a>
+    </div>
+
+    <div class="subject">
+      <h3>مهارات الحياة والعمل</h3>
+      <p style="color:#ccc;">قريباً 🔜</p>
+    </div>
+
+    <div class="subject">
+      <h3>الثقافة الوطنية والمدنية</h3>
+      <a href="https://drive.google.com/uc?export=download&id=1zw6ezVWQqqi0gG5T2YTU6eYgQinlHhYC" target="_blank">تحميل الكتاب (PDF)</a>
+    </div>
+  </section>
+
+  <section id="exams" class="section">
+    <h2>📝 أسئلة امتحانات سابقة</h2>
+
+    <div class="subject">
+      <h3>اللغة الإنجليزية</h3>
+      <a href="https://drive.google.com/uc?export=download&id=1MXeBZ9XSNXwMmzTDlkQvBn1TzWytzzbx" target="_blank">ميد — PDF</a>
+    </div>
+
+    <div class="subject">
+      <h3>الثقافة الوطنية والمدنية</h3>
+      <a href="https://drive.google.com/uc?export=download&id=1XTOHXDsPfoTNdNPUfm5AfvaRmPzxKE3X" target="_blank">ميد — PDF</a>
+    </div>
+
+    <div class="subject">
+      <h3>الريادة والابتكار</h3>
+      <a href="https://drive.google.com/uc?export=download&id=1iTBbwLZWcKnl3yp1csMQlSQnva5Val9z" target="_blank">ميد — PDF</a>
+    </div>
+  </section>
+
+  <section id="videos" class="section">
+    <h2>🎥 فيديوهات تعليمية</h2>
+
+    <p>تابع الفيديو التالي لتتعلم طريقة تسجيل الحضور والغياب:</p>
+
+    <iframe width="100%" height="315"
+      src="https://www.youtube.com/embed/JyGtGUAgqCA"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </section>
+
+  <footer>
+    🌿 نتمنى لكم دوام التوفيق والنجاح — منصة الطالب © 2025 🌿
+  </footer> أنشاء الطالب عبدالرحمن .
+
+</body>
+</html>
